@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Los celos no son amor</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #efe8df;
+      color: #2b2b2b;
+    }
+
+    .contenedor {
+      width: 100%;
+      max-width: 520px;
+      margin: auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .imagen {
+      width: 100%;
+      border-radius: 18px;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.18);
+    }
+
+    .frase {
+      font-size: 1.15rem;
+      line-height: 1.5;
+      margin: 24px 5px;
+    }
+
+    .boton {
+      display: inline-block;
+      width: 100%;
+      padding: 18px;
+      border: none;
+      border-radius: 14px;
+      background: #222;
+      color: white;
+      font-size: 1.2rem;
+      font-weight: bold;
+      cursor: pointer;
+      margin-bottom: 15px;
+    }
+
+    .boton:hover {
+      opacity: 0.9;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .pie {
+      margin-top: 28px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="contenedor">
+
+    <h1>Los celos no son amor</h1>
+
+    <img
+      src="imagen.png"
+      alt="Los celos no son amor"
+      class="imagen"
+    >
+
+    <p class="frase">
+      Amar no es controlar. Amar es confiar, respetar y dejar ser.
+    </p>
+
+    <button class="boton" onclick="reproducirAudio()">
+      ▶ Escuchar
+    </button>
+
+    <audio id="audio" controls>
+      <source src="audio.mp3" type="audio/mpeg">
+      Tu navegador no puede reproducir el audio.
+    </audio>
+
+    <div class="pie">
+      Escaneá, escuchá y reflexioná.
+    </div>
+
+  </div>
+
+  <script>
+    function reproducirAudio() {
+      const audio = document.getElementById("audio");
+      audio.play();
+    }
+  </script>
+
+</body>
+</html>
